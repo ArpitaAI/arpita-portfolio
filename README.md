@@ -1,24 +1,49 @@
-# Arpita Islam Portfolio
+# Arpita Islam | Personal Portfolio
 
-A responsive React + Vite personal portfolio.
+**Computer Science & Engineering | AI/ML Enthusiast**
 
-## Run locally
+Welcome to my personal portfolio repository!
 
-1. Install Node.js (LTS).
-2. Open this folder in VS Code.
-3. Open Terminal and run:
+My portfolio showcases my academic background, technical skills, projects, research interests, and extracurricular activities.
 
-```bash
-npm install
-npm run dev
-```
+## 🌐 Live Portfolio
 
-4. Open the local URL printed by Vite (usually http://localhost:5173).
+**[Visit My Portfolio](https://arpita-portfolio-gamma.vercel.app/)**
 
-## Build for deployment
 
-```bash
-npm run build
-```
+## Technologies
 
-The production website is created in the `dist` folder.
+- React.js
+- JavaScript
+- HTML5 & CSS3
+- Vite
+- Responsive Web Design
+
+##  Run Locally
+
+1. Clone this repository:
+
+   `git clone https://github.com/ArpitaAI/arpita-portfolio.git`
+
+2. Navigate to the project folder:
+
+   `cd arpita-portfolio`
+
+3. Install dependencies:
+
+   `npm install`
+
+4. Start the development server:
+
+   `npm run dev`
+
+## Connect With Me
+
+- **GitHub:** https://github.com/ArpitaAI
+- **LinkedIn:** https://www.linkedin.com/in/arpita-islam/
+- **YouTube:** https://www.youtube.com/@arpita-o5g8r
+- **Email:** arpita.stu@gmail.com
+
+---
+
+*Learning with purpose. Building with curiosity. Creating meaningful solutions.*
