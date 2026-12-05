@@ -151,8 +151,9 @@ export const skillGroups = [
     title: 'Programming Languages',
     skills: [
       'Python',
-      'R',
       'Java',
+      'JavaScript',
+      'R',
       'C++',
       'SQL'
     ]
